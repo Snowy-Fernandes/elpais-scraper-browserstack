@@ -26,3 +26,8 @@ The goal of the project is to demonstrate web scraping, basic text processing, A
 - Safe fallback if translation API rate limits  
 
 ---
+<img width="1352" height="721" alt="image" src="https://github.com/user-attachments/assets/70afc72f-ccb1-4a19-918f-407295885dbe" />
+<img width="1365" height="697" alt="image" src="https://github.com/user-attachments/assets/f436162e-a0b1-4456-b696-d3d7eb3d5a11" />
+<img width="1365" height="723" alt="image" src="https://github.com/user-attachments/assets/ce112814-3b3d-4d33-8228-eb307413feae" />
+
+
